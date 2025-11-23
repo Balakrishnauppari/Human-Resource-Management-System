@@ -7,7 +7,7 @@ A complete **Human Resource Management System** built using **React (Frontend)**
 ##  1. Clone the Repository
 
 ```bash
-git clone <>
+git clone <https://github.com/Balakrishnauppari/Human-Resource-Management-System.git>
 cd hrms
 ```
 
